@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h2>Weather Dashboard</h2>
+        
+        <!-- Search Functionality -->
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name (e.g., London, Mumbai)...">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <!-- Status & Error Handling Displays -->
+        <div id="loading-text" class="hidden">Fetching live data...</div>
+        <div id="error-message" class="hidden"></div>
+
+        <!-- Dynamic Metrics Display -->
+        <div id="weather-card" class="weather-card hidden">
+            <h3 id="location-name">City Name</h3>
+            <div class="metrics-grid">
+                <div class="metric-item">
+                    <span class="label">Temperature</span>
+                    <span class="value" id="temp-val">--</span>
+                </div>
+                <div class="metric-item">
+                    <span class="label">Humidity</span>
+                    <span class="value" id="humidity-val">--</span>
+                </div>
+                <div class="metric-item">
+                    <span class="label">Wind Speed</span>
+                    <span class="value" id="wind-val">--</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

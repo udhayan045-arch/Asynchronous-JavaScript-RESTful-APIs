@@ -1,0 +1,67 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.dashboard-container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    width: 400px;
+    text-align: center;
+}
+h2 { color: #2d3436; margin-top: 0; }
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #dfe6e9;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+input:focus { border-color: #74b9ff; }
+button {
+    background-color: #0984e3;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover { background-color: #0284c7; }
+.hidden { display: none !important; }
+#loading-text { color: #0984e3; font-weight: bold; margin: 15px 0; }
+#error-message { color: #d63031; background: #ffeaa7; padding: 10px; border-radius: 6px; margin: 15px 0; }
+.weather-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+}
+.weather-card h3 { margin: 0 0 15px 0; color: #2d3436; font-size: 22px; }
+.metrics-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.metric-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+.metric-item .label { color: #64748b; font-weight: 500; }
+.metric-item .value { color: #0f172a; font-weight: bold; }
